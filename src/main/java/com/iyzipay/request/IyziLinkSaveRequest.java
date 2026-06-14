@@ -26,6 +26,7 @@ public class IyziLinkSaveRequest extends Request {
 
     public void setName(String name) {
         this.name = name;
+        markFieldModified("name");
     }
 
     public String getDescription() {
@@ -34,6 +35,7 @@ public class IyziLinkSaveRequest extends Request {
 
     public void setDescription(String description) {
         this.description = description;
+        markFieldModified("description");
     }
 
     public String getBase64EncodedImage() {
@@ -42,6 +44,7 @@ public class IyziLinkSaveRequest extends Request {
 
     public void setBase64EncodedImage(String base64EncodedImage) {
         this.base64EncodedImage = base64EncodedImage;
+        markFieldModified("base64EncodedImage");
     }
 
     public BigDecimal getPrice() {
@@ -50,6 +53,7 @@ public class IyziLinkSaveRequest extends Request {
 
     public void setPrice(BigDecimal price) {
         this.price = price;
+        markFieldModified("price");
     }
 
     public String getCurrency() {
@@ -58,6 +62,7 @@ public class IyziLinkSaveRequest extends Request {
 
     public void setCurrency(String currency) {
         this.currency = currency;
+        markFieldModified("currency");
     }
 
     public Boolean getAddressIgnorable() {
@@ -66,6 +71,7 @@ public class IyziLinkSaveRequest extends Request {
 
     public void setAddressIgnorable(Boolean addressIgnorable) {
         this.addressIgnorable = addressIgnorable;
+        markFieldModified("addressIgnorable");
     }
 
     public Integer getSoldLimit() {
@@ -74,6 +80,7 @@ public class IyziLinkSaveRequest extends Request {
 
     public void setSoldLimit(Integer soldLimit) {
         this.soldLimit = soldLimit;
+        markFieldModified("soldLimit");
     }
 
     public Boolean getInstallmentRequested() {
@@ -82,6 +89,7 @@ public class IyziLinkSaveRequest extends Request {
 
     public void setInstallmentRequested(Boolean installmentRequested) {
         this.installmentRequested = installmentRequested;
+        markFieldModified("installmentRequested");
     }
 
     @Override

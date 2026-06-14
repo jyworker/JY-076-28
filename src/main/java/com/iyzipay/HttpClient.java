@@ -52,7 +52,7 @@ public class HttpClient {
     }
 
     private <T> T exchange(String url, Proxy proxy, HttpMethod httpMethod, Map<String, String> headers, Object request, Class<T> responseType) {
-        Gson gson = new Gson();
+        Gson gson = GsonProvider.getGsonForRequest(request);
         String body = gson.toJson(request);
         try {
             InputStream content = request == null ? null : new ByteArrayInputStream(body.getBytes(DEFAULT_CHARSET));

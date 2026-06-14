@@ -25,6 +25,7 @@ public class IyziLink extends IyzipayResource {
     public static IyziLinkSaveResource update(String token, IyziLinkSaveRequest request, Options options) {
         String path = V2_IYZILINK_PRODUCTS + "/" + token;
         String uri = options.getBaseUrl() + path + getQueryParams(request);
+        request.setPartialUpdate(true);
         return HttpClient.create().put(uri,
                 getHttpProxy(options),
                 getHttpHeadersV2(path, request, options),
